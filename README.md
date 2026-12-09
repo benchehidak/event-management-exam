@@ -1,5 +1,6 @@
 # Equipment Manager
 //test comment
+//test comment 2
 Application web pédagogique de gestion d'un parc informatique, développée avec Flask et SQLAlchemy.
 
 ## Fonctionnalités
