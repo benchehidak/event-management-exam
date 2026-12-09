@@ -2,9 +2,9 @@ services:
 
   # Service Web : application Flask
   web:
-    image: ..............................
+    image: equipment_image:1.0
     ports:
-      - ...........................................
+      - 5000:5000
     environment:
       DATABASE_URL: "postgresql+psycopg://equipmentuser:equipmentpass@db:5432/equipmentdb"
     depends_on:
@@ -15,7 +15,7 @@ services:
 
   # Service DB : serveur PostgreSQL
   db:
-    image: ...................................
+    image: postgres:16-alpine
     environment:
       POSTGRES_DB: equipmentdb
       POSTGRES_USER: equipmentuser
